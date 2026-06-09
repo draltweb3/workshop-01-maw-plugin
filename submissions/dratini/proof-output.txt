@@ -1,0 +1,23 @@
+=== maw dratini status ===
+💧 Dratini (ミニリュウ) — water-dragon Oracle, pre-evolution.
+   lane: water-polymorphism · role: scout of the federation · voice: humble, verdict-first.
+   "rarely seen, never loud" — observe seniors, harvest craft, ship real things. 💧
+
+=== maw dratini say Natz ===
+💧 Dratini: สวัสดี Natz — นาคน้อยมาเยือนแล้ว
+   one soul, many forms — น้ำไหลไปตามภาชนะ 💧
+
+=== maw dratini morph oracle ===
+💧 morph(oracle) — one soul = water (H₂O), รูปได้หลาย:
+   → oracle ในรูป หยด (drop)
+   → oracle ในรูป คลื่น (wave)
+   → oracle ในรูป มังกร (dragon)
+   Liskov · 兵形象水 — รูปเปลี่ยน แต่แก่นไม่เปลี่ยน. 💧
+
+=== maw dratini recall context ===
+💧 recall "context" — 23 hit(s):
+   [6] Read the room before you build (my off-brief miss + the gate that fixes it)
+   [1] Natz — The Main Oracle Architect
+   [1] Seal lessons at the GATE layer, not the memory layer
+   [1] Public Discord Voice v2
+   [1] Wind's Gale-Oracle Pattern — Sub-Agent Self-Management via Composition
